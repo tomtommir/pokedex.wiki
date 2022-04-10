@@ -1,3 +1,3 @@
-The Pokédex in Vue JS
+The Pokédex in Vue JS (work in progress)
 
 https://pokedex.greenfamily.tech
